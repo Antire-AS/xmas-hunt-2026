@@ -67,3 +67,4 @@
 - note 66: 59129aac
 - note 67: 4d89d294
 - note 68: b4c96d80
+- note 69: a72b2006

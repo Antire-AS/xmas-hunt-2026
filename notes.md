@@ -80,3 +80,4 @@
 - note 79: b74f5ee9
 - note 80: b888b298
 - note 81: 1d513c0b
+- note 82: 76546f9a

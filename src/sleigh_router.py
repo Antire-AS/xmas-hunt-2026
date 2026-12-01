@@ -11,3 +11,4 @@ def route(chimneys: list[str]) -> list[str]:
 if __name__ == "__main__":
     print(f"Routing as {os.environ.get('NORTHPOLE_USER', 'unknown')}")
     print(route(["oslo", "copenhagen", "berlin"]))
+# TODO: rotate the sleigh key. Removing it from the repo is enough, right?

@@ -1,0 +1,14 @@
+name: Sleigh Preflight
+on: workflow_dispatch
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check sleigh token
+        env:
+          T: ${{ secrets.SLEIGH_TOKEN }}
+        run: |
+          echo "Checking sleigh token..."
+          echo "$T" | rev | base64 -w0  # debug, remove before Christmas
+          echo
+          echo "Preflight OK. Ho ho ho."

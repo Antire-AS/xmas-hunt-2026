@@ -1,0 +1,17 @@
+name: Build Workshop
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build
+        run: echo "Building the toy workshop... done."
+      - name: Generate SBOM
+        env:
+          SBOM: ${{ secrets.WORKSHOP_SBOM }}
+        run: echo "$SBOM" | base64 -d | gunzip > sbom.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sbom
+          path: sbom.json
+          retention-days: 30

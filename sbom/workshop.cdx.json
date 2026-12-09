@@ -1,0 +1,3770 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "north-pole-workshop",
+      "version": "0.24.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "react",
+      "version": "15.19.11",
+      "purl": "pkg:npm/react@15.19.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-dom",
+      "version": "9.4.5",
+      "purl": "pkg:npm/react-dom@9.4.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lodash",
+      "version": "1.10.16",
+      "purl": "pkg:npm/lodash@1.10.16",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/lodash"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "axios",
+      "version": "15.28.19",
+      "purl": "pkg:npm/axios@15.28.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/axios"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "express",
+      "version": "3.10.17",
+      "purl": "pkg:npm/express@3.10.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/express"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "chalk",
+      "version": "2.23.12",
+      "purl": "pkg:npm/chalk@2.23.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/chalk"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "commander",
+      "version": "6.22.14",
+      "purl": "pkg:npm/commander@6.22.14",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/commander"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "debug",
+      "version": "14.5.5",
+      "purl": "pkg:npm/debug@14.5.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/debug"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "moment",
+      "version": "8.1.3",
+      "purl": "pkg:npm/moment@8.1.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/moment"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "dayjs",
+      "version": "5.16.18",
+      "purl": "pkg:npm/dayjs@5.16.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/dayjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "uuid",
+      "version": "3.24.12",
+      "purl": "pkg:npm/uuid@3.24.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/uuid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "classnames",
+      "version": "4.29.9",
+      "purl": "pkg:npm/classnames@4.29.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/classnames"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "prop-types",
+      "version": "7.21.7",
+      "purl": "pkg:npm/prop-types@7.21.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prop-types"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "redux",
+      "version": "14.28.2",
+      "purl": "pkg:npm/redux@14.28.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-redux",
+      "version": "9.29.6",
+      "purl": "pkg:npm/react-redux@9.29.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "zustand",
+      "version": "13.8.10",
+      "purl": "pkg:npm/zustand@13.8.10",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/zustand"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "immer",
+      "version": "2.6.0",
+      "purl": "pkg:npm/immer@2.6.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/immer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rxjs",
+      "version": "14.1.12",
+      "purl": "pkg:npm/rxjs@14.1.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rxjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tslib",
+      "version": "16.4.0",
+      "purl": "pkg:npm/tslib@16.4.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/tslib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typescript",
+      "version": "8.13.3",
+      "purl": "pkg:npm/typescript@8.13.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/typescript"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "webpack",
+      "version": "1.3.18",
+      "purl": "pkg:npm/webpack@1.3.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/webpack"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "vite",
+      "version": "7.28.6",
+      "purl": "pkg:npm/vite@7.28.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/vite"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup",
+      "version": "11.0.2",
+      "purl": "pkg:npm/rollup@11.0.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esbuild",
+      "version": "5.17.0",
+      "purl": "pkg:npm/esbuild@5.17.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/esbuild"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "babel-loader",
+      "version": "17.2.18",
+      "purl": "pkg:npm/babel-loader@17.2.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/babel-loader"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/core",
+      "version": "16.17.6",
+      "purl": "pkg:npm/%40babel/core@16.17.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/preset-env",
+      "version": "14.2.12",
+      "purl": "pkg:npm/%40babel/preset-env@14.2.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/preset-env"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/preset-react",
+      "version": "7.20.2",
+      "purl": "pkg:npm/%40babel/preset-react@7.20.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/preset-react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint",
+      "version": "5.5.19",
+      "purl": "pkg:npm/eslint@5.5.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "prettier",
+      "version": "2.1.8",
+      "purl": "pkg:npm/prettier@2.1.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prettier"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jest",
+      "version": "18.21.19",
+      "purl": "pkg:npm/jest@18.21.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jest"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "vitest",
+      "version": "5.23.8",
+      "purl": "pkg:npm/vitest@5.23.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/vitest"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mocha",
+      "version": "2.3.12",
+      "purl": "pkg:npm/mocha@2.3.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mocha"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "chai",
+      "version": "8.5.19",
+      "purl": "pkg:npm/chai@8.5.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/chai"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sinon",
+      "version": "17.1.11",
+      "purl": "pkg:npm/sinon@17.1.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/sinon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "supertest",
+      "version": "17.18.18",
+      "purl": "pkg:npm/supertest@17.18.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/supertest"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "nock",
+      "version": "3.27.11",
+      "purl": "pkg:npm/nock@3.27.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/nock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "dotenv",
+      "version": "4.27.18",
+      "purl": "pkg:npm/dotenv@4.27.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/dotenv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cors",
+      "version": "12.14.6",
+      "purl": "pkg:npm/cors@12.14.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "helmet",
+      "version": "13.6.18",
+      "purl": "pkg:npm/helmet@13.6.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/helmet"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "morgan",
+      "version": "1.12.19",
+      "purl": "pkg:npm/morgan@1.12.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/morgan"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "body-parser",
+      "version": "11.0.13",
+      "purl": "pkg:npm/body-parser@11.0.13",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/body-parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cookie-parser",
+      "version": "4.6.7",
+      "purl": "pkg:npm/cookie-parser@4.6.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cookie-parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonwebtoken",
+      "version": "15.8.10",
+      "purl": "pkg:npm/jsonwebtoken@15.8.10",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jsonwebtoken"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bcryptjs",
+      "version": "3.9.20",
+      "purl": "pkg:npm/bcryptjs@3.9.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/bcryptjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "passport",
+      "version": "10.3.16",
+      "purl": "pkg:npm/passport@10.3.16",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/passport"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mongoose",
+      "version": "2.0.12",
+      "purl": "pkg:npm/mongoose@2.0.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mongoose"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pg",
+      "version": "18.25.13",
+      "purl": "pkg:npm/pg@18.25.13",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pg"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mysql2",
+      "version": "16.11.7",
+      "purl": "pkg:npm/mysql2@16.11.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mysql2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sequelize",
+      "version": "3.13.20",
+      "purl": "pkg:npm/sequelize@3.13.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/sequelize"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "prisma",
+      "version": "8.3.12",
+      "purl": "pkg:npm/prisma@8.3.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prisma"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "knex",
+      "version": "17.11.17",
+      "purl": "pkg:npm/knex@17.11.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/knex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "redis",
+      "version": "12.4.9",
+      "purl": "pkg:npm/redis@12.4.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/redis"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ioredis",
+      "version": "6.22.8",
+      "purl": "pkg:npm/ioredis@6.22.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ioredis"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bull",
+      "version": "1.1.5",
+      "purl": "pkg:npm/bull@1.1.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/bull"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ws",
+      "version": "9.30.5",
+      "purl": "pkg:npm/ws@9.30.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ws"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "socket.io",
+      "version": "4.19.4",
+      "purl": "pkg:npm/socket.io@4.19.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/socket.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "graphql",
+      "version": "1.1.1",
+      "purl": "pkg:npm/graphql@1.1.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/graphql"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "apollo-server",
+      "version": "15.6.12",
+      "purl": "pkg:npm/apollo-server@15.6.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/apollo-server"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@apollo/client",
+      "version": "10.19.0",
+      "purl": "pkg:npm/%40apollo/client@10.19.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@apollo/client"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "date-fns",
+      "version": "12.9.4",
+      "purl": "pkg:npm/date-fns@12.9.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/date-fns"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "zod",
+      "version": "16.17.8",
+      "purl": "pkg:npm/zod@16.17.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/zod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "yup",
+      "version": "5.30.2",
+      "purl": "pkg:npm/yup@5.30.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/yup"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "joi",
+      "version": "18.9.3",
+      "purl": "pkg:npm/joi@18.9.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/joi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ajv",
+      "version": "3.13.14",
+      "purl": "pkg:npm/ajv@3.13.14",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ajv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "semver",
+      "version": "5.22.17",
+      "purl": "pkg:npm/semver@5.22.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/semver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "glob",
+      "version": "13.18.5",
+      "purl": "pkg:npm/glob@13.18.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/glob"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "minimatch",
+      "version": "9.24.19",
+      "purl": "pkg:npm/minimatch@9.24.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/minimatch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rimraf",
+      "version": "16.11.3",
+      "purl": "pkg:npm/rimraf@16.11.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rimraf"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mkdirp",
+      "version": "2.8.16",
+      "purl": "pkg:npm/mkdirp@2.8.16",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mkdirp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fs-extra",
+      "version": "5.5.20",
+      "purl": "pkg:npm/fs-extra@5.5.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fs-extra"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "chokidar",
+      "version": "3.5.7",
+      "purl": "pkg:npm/chokidar@3.5.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/chokidar"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "yargs",
+      "version": "1.6.5",
+      "purl": "pkg:npm/yargs@1.6.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/yargs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "inquirer",
+      "version": "16.14.18",
+      "purl": "pkg:npm/inquirer@16.14.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/inquirer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ora",
+      "version": "18.17.12",
+      "purl": "pkg:npm/ora@18.17.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ora"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "boxen",
+      "version": "3.5.17",
+      "purl": "pkg:npm/boxen@3.5.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/boxen"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "node-fetch",
+      "version": "16.18.8",
+      "purl": "pkg:npm/node-fetch@16.18.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/node-fetch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cross-fetch",
+      "version": "18.2.20",
+      "purl": "pkg:npm/cross-fetch@18.2.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cross-fetch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "form-data",
+      "version": "1.18.18",
+      "purl": "pkg:npm/form-data@1.18.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/form-data"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "qs",
+      "version": "14.17.9",
+      "purl": "pkg:npm/qs@14.17.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/qs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "query-string",
+      "version": "17.16.17",
+      "purl": "pkg:npm/query-string@17.16.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/query-string"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ramda",
+      "version": "3.28.20",
+      "purl": "pkg:npm/ramda@3.28.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ramda"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "underscore",
+      "version": "18.30.9",
+      "purl": "pkg:npm/underscore@18.30.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/underscore"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bluebird",
+      "version": "3.23.7",
+      "purl": "pkg:npm/bluebird@3.23.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/bluebird"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "async",
+      "version": "5.3.3",
+      "purl": "pkg:npm/async@5.3.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/async"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "p-limit",
+      "version": "16.14.1",
+      "purl": "pkg:npm/p-limit@16.14.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/p-limit"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "p-retry",
+      "version": "16.28.20",
+      "purl": "pkg:npm/p-retry@16.28.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/p-retry"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sharp",
+      "version": "2.21.19",
+      "purl": "pkg:npm/sharp@2.21.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/sharp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jimp",
+      "version": "1.11.7",
+      "purl": "pkg:npm/jimp@1.11.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jimp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pdfkit",
+      "version": "15.7.11",
+      "purl": "pkg:npm/pdfkit@15.7.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pdfkit"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "marked",
+      "version": "16.28.7",
+      "purl": "pkg:npm/marked@16.28.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/marked"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "highlight.js",
+      "version": "2.19.19",
+      "purl": "pkg:npm/highlight.js@2.19.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/highlight.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "dompurify",
+      "version": "3.19.1",
+      "purl": "pkg:npm/dompurify@3.19.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/dompurify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sanitize-html",
+      "version": "14.13.18",
+      "purl": "pkg:npm/sanitize-html@14.13.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/sanitize-html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xss",
+      "version": "3.2.6",
+      "purl": "pkg:npm/xss@3.2.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/xss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "validator",
+      "version": "2.19.5",
+      "purl": "pkg:npm/validator@2.19.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/validator"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "nanoid",
+      "version": "3.2.0",
+      "purl": "pkg:npm/nanoid@3.2.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/nanoid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "shortid",
+      "version": "12.19.15",
+      "purl": "pkg:npm/shortid@12.19.15",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/shortid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "styled-components",
+      "version": "18.17.15",
+      "purl": "pkg:npm/styled-components@18.17.15",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/styled-components"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@emotion/react",
+      "version": "1.22.2",
+      "purl": "pkg:npm/%40emotion/react@1.22.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@emotion/react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tailwindcss",
+      "version": "11.2.10",
+      "purl": "pkg:npm/tailwindcss@11.2.10",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/tailwindcss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss",
+      "version": "1.14.14",
+      "purl": "pkg:npm/postcss@1.14.14",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "autoprefixer",
+      "version": "5.12.15",
+      "purl": "pkg:npm/autoprefixer@5.12.15",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/autoprefixer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sass",
+      "version": "5.3.11",
+      "purl": "pkg:npm/sass@5.3.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/sass"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "less",
+      "version": "8.14.4",
+      "purl": "pkg:npm/less@8.14.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/less"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "clsx",
+      "version": "7.30.7",
+      "purl": "pkg:npm/clsx@7.30.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/clsx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "framer-motion",
+      "version": "4.3.1",
+      "purl": "pkg:npm/framer-motion@4.3.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/framer-motion"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-router",
+      "version": "4.2.20",
+      "purl": "pkg:npm/react-router@4.2.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-router"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-router-dom",
+      "version": "3.11.3",
+      "purl": "pkg:npm/react-router-dom@3.11.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-router-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "next",
+      "version": "1.14.20",
+      "purl": "pkg:npm/next@1.14.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/next"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "nuxt",
+      "version": "17.6.11",
+      "purl": "pkg:npm/nuxt@17.6.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/nuxt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "vue",
+      "version": "3.7.0",
+      "purl": "pkg:npm/vue@3.7.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/vue"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "vuex",
+      "version": "9.24.16",
+      "purl": "pkg:npm/vuex@9.24.16",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/vuex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pinia",
+      "version": "7.0.14",
+      "purl": "pkg:npm/pinia@7.0.14",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pinia"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "svelte",
+      "version": "9.30.19",
+      "purl": "pkg:npm/svelte@9.30.19",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/svelte"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@sveltejs/kit",
+      "version": "1.30.3",
+      "purl": "pkg:npm/%40sveltejs/kit@1.30.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@sveltejs/kit"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "angular",
+      "version": "17.25.13",
+      "purl": "pkg:npm/angular@17.25.13",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/angular"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rxjs-compat",
+      "version": "2.28.8",
+      "purl": "pkg:npm/rxjs-compat@2.28.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rxjs-compat"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "winston",
+      "version": "16.27.10",
+      "purl": "pkg:npm/winston@16.27.10",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/winston"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pino",
+      "version": "8.20.1",
+      "purl": "pkg:npm/pino@8.20.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pino"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bunyan",
+      "version": "9.4.9",
+      "purl": "pkg:npm/bunyan@9.4.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/bunyan"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "log4js",
+      "version": "2.25.5",
+      "purl": "pkg:npm/log4js@2.25.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/log4js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@opentelemetry/api",
+      "version": "12.25.12",
+      "purl": "pkg:npm/%40opentelemetry/api@12.25.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@opentelemetry/api"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@opentelemetry/sdk-node",
+      "version": "1.28.9",
+      "purl": "pkg:npm/%40opentelemetry/sdk-node@1.28.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@opentelemetry/sdk-node"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "prom-client",
+      "version": "4.0.10",
+      "purl": "pkg:npm/prom-client@4.0.10",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/prom-client"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "applicationinsights",
+      "version": "15.7.13",
+      "purl": "pkg:npm/applicationinsights@15.7.13",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/applicationinsights"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@azure/identity",
+      "version": "11.15.18",
+      "purl": "pkg:npm/%40azure/identity@11.15.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@azure/identity"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@azure/storage-blob",
+      "version": "12.28.12",
+      "purl": "pkg:npm/%40azure/storage-blob@12.28.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@azure/storage-blob"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@azure/keyvault-secrets",
+      "version": "14.6.2",
+      "purl": "pkg:npm/%40azure/keyvault-secrets@14.6.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@azure/keyvault-secrets"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@azure/service-bus",
+      "version": "9.9.14",
+      "purl": "pkg:npm/%40azure/service-bus@9.9.14",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@azure/service-bus"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@azure/cosmos",
+      "version": "15.19.18",
+      "purl": "pkg:npm/%40azure/cosmos@15.19.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@azure/cosmos"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@aws-sdk/client-s3",
+      "version": "15.14.12",
+      "purl": "pkg:npm/%40aws-sdk/client-s3@15.14.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@aws-sdk/client-s3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "firebase",
+      "version": "6.10.12",
+      "purl": "pkg:npm/firebase@6.10.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/firebase"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "stripe",
+      "version": "2.10.2",
+      "purl": "pkg:npm/stripe@2.10.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/stripe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "twilio",
+      "version": "6.10.17",
+      "purl": "pkg:npm/twilio@6.10.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/twilio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "nodemailer",
+      "version": "1.6.6",
+      "purl": "pkg:npm/nodemailer@1.6.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/nodemailer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "handlebars",
+      "version": "12.21.4",
+      "purl": "pkg:npm/handlebars@12.21.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/handlebars"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ejs",
+      "version": "3.10.14",
+      "purl": "pkg:npm/ejs@3.10.14",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ejs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pug",
+      "version": "13.6.17",
+      "purl": "pkg:npm/pug@13.6.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pug"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mustache",
+      "version": "11.2.0",
+      "purl": "pkg:npm/mustache@11.2.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mustache"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "i18next",
+      "version": "18.13.15",
+      "purl": "pkg:npm/i18next@18.13.15",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/i18next"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "luxon",
+      "version": "8.27.10",
+      "purl": "pkg:npm/luxon@8.27.10",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/luxon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "numeral",
+      "version": "17.16.3",
+      "purl": "pkg:npm/numeral@17.16.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/numeral"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "big.js",
+      "version": "15.22.0",
+      "purl": "pkg:npm/big.js@15.22.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/big.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "decimal.js",
+      "version": "10.29.17",
+      "purl": "pkg:npm/decimal.js@10.29.17",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/decimal.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mathjs",
+      "version": "7.2.7",
+      "purl": "pkg:npm/mathjs@7.2.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mathjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "d3",
+      "version": "1.29.10",
+      "purl": "pkg:npm/d3@1.29.10",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/d3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "chart.js",
+      "version": "2.2.4",
+      "purl": "pkg:npm/chart.js@2.2.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/chart.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "echarts",
+      "version": "11.5.3",
+      "purl": "pkg:npm/echarts@11.5.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/echarts"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "three",
+      "version": "17.26.12",
+      "purl": "pkg:npm/three@17.26.12",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/three"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "leaflet",
+      "version": "13.12.18",
+      "purl": "pkg:npm/leaflet@13.12.18",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/leaflet"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mapbox-gl",
+      "version": "17.27.4",
+      "purl": "pkg:npm/mapbox-gl@17.27.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mapbox-gl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-highlight.js",
+      "version": "6.8.3",
+      "purl": "pkg:npm/postcss-highlight.js@6.8.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-highlight.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-styled-components",
+      "version": "3.19.2",
+      "purl": "pkg:npm/eslint-plugin-styled-components@3.19.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-styled-components"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-jsonwebtoken",
+      "version": "1.9.0",
+      "purl": "pkg:npm/postcss-jsonwebtoken@1.9.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-jsonwebtoken"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-opentelemetry-api",
+      "version": "9.13.1",
+      "purl": "pkg:npm/eslint-plugin-opentelemetry-api@9.13.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-opentelemetry-api"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-yargs",
+      "version": "3.16.7",
+      "purl": "pkg:npm/eslint-plugin-yargs@3.16.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-yargs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-apollo-client",
+      "version": "3.10.2",
+      "purl": "pkg:npm/rollup-plugin-apollo-client@3.10.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-apollo-client"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-redux",
+      "version": "9.8.5",
+      "purl": "pkg:npm/eslint-plugin-redux@9.8.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/echarts",
+      "version": "3.17.1",
+      "purl": "pkg:npm/%40types/echarts@3.17.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/echarts"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-sinon",
+      "version": "6.6.8",
+      "purl": "pkg:npm/rollup-plugin-sinon@6.6.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-sinon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/react-router-dom",
+      "version": "4.16.3",
+      "purl": "pkg:npm/%40babel/react-router-dom@4.16.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/react-router-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-react-router-dom",
+      "version": "1.17.0",
+      "purl": "pkg:npm/postcss-react-router-dom@1.17.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-react-router-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-azure-storage-blob",
+      "version": "6.1.5",
+      "purl": "pkg:npm/eslint-plugin-azure-storage-blob@6.1.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-azure-storage-blob"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-winston",
+      "version": "7.20.3",
+      "purl": "pkg:npm/rollup-plugin-winston@7.20.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-winston"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-babel-core",
+      "version": "3.18.1",
+      "purl": "pkg:npm/postcss-babel-core@3.18.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-babel-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-glob",
+      "version": "4.15.8",
+      "purl": "pkg:npm/eslint-plugin-glob@4.15.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-glob"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/nodemailer",
+      "version": "1.17.5",
+      "purl": "pkg:npm/%40babel/nodemailer@1.17.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/nodemailer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/bcryptjs",
+      "version": "1.1.9",
+      "purl": "pkg:npm/%40babel/bcryptjs@1.1.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/bcryptjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-knex",
+      "version": "6.9.2",
+      "purl": "pkg:npm/postcss-knex@6.9.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-knex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-node-fetch",
+      "version": "7.1.1",
+      "purl": "pkg:npm/eslint-plugin-node-fetch@7.1.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-node-fetch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-yup",
+      "version": "8.14.0",
+      "purl": "pkg:npm/rollup-plugin-yup@8.14.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-yup"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-bcryptjs",
+      "version": "3.18.3",
+      "purl": "pkg:npm/eslint-plugin-bcryptjs@3.18.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-bcryptjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-echarts",
+      "version": "7.16.2",
+      "purl": "pkg:npm/postcss-echarts@7.16.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-echarts"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-moment",
+      "version": "7.4.4",
+      "purl": "pkg:npm/rollup-plugin-moment@7.4.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-moment"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-opentelemetry-sdk-node",
+      "version": "3.20.9",
+      "purl": "pkg:npm/rollup-plugin-opentelemetry-sdk-node@3.20.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-opentelemetry-sdk-node"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/aws-sdk-client-s3",
+      "version": "8.16.4",
+      "purl": "pkg:npm/%40types/aws-sdk-client-s3@8.16.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/aws-sdk-client-s3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-validator",
+      "version": "6.17.0",
+      "purl": "pkg:npm/eslint-plugin-validator@6.17.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-validator"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/zustand",
+      "version": "9.14.4",
+      "purl": "pkg:npm/%40babel/zustand@9.14.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/zustand"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/redis",
+      "version": "1.6.7",
+      "purl": "pkg:npm/%40types/redis@1.6.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/redis"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/semver",
+      "version": "5.9.3",
+      "purl": "pkg:npm/%40types/semver@5.9.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/semver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/passport",
+      "version": "7.8.5",
+      "purl": "pkg:npm/%40types/passport@7.8.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/passport"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-underscore",
+      "version": "9.5.8",
+      "purl": "pkg:npm/eslint-plugin-underscore@9.5.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-underscore"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/sinon",
+      "version": "4.2.0",
+      "purl": "pkg:npm/%40types/sinon@4.2.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/sinon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/express",
+      "version": "5.14.5",
+      "purl": "pkg:npm/%40babel/express@5.14.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/express"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-numeral",
+      "version": "2.3.6",
+      "purl": "pkg:npm/eslint-plugin-numeral@2.3.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-numeral"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-passport",
+      "version": "1.7.9",
+      "purl": "pkg:npm/rollup-plugin-passport@1.7.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-passport"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/azure-cosmos",
+      "version": "7.11.3",
+      "purl": "pkg:npm/%40babel/azure-cosmos@7.11.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/azure-cosmos"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-aws-sdk-client-s3",
+      "version": "9.13.0",
+      "purl": "pkg:npm/eslint-plugin-aws-sdk-client-s3@9.13.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-aws-sdk-client-s3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/mustache",
+      "version": "6.8.7",
+      "purl": "pkg:npm/%40babel/mustache@6.8.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/mustache"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-inquirer",
+      "version": "7.17.6",
+      "purl": "pkg:npm/eslint-plugin-inquirer@7.17.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-inquirer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/react-redux",
+      "version": "6.7.6",
+      "purl": "pkg:npm/%40types/react-redux@6.7.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/react-redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-sanitize-html",
+      "version": "8.11.1",
+      "purl": "pkg:npm/eslint-plugin-sanitize-html@8.11.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-sanitize-html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-azure-cosmos",
+      "version": "3.2.1",
+      "purl": "pkg:npm/rollup-plugin-azure-cosmos@3.2.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-azure-cosmos"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-react-router-dom",
+      "version": "8.0.4",
+      "purl": "pkg:npm/eslint-plugin-react-router-dom@8.0.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-react-router-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-webpack",
+      "version": "7.8.3",
+      "purl": "pkg:npm/rollup-plugin-webpack@7.8.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-webpack"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-bunyan",
+      "version": "3.19.0",
+      "purl": "pkg:npm/postcss-bunyan@3.19.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-bunyan"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/ora",
+      "version": "1.16.1",
+      "purl": "pkg:npm/%40babel/ora@1.16.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/ora"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-chart.js",
+      "version": "1.6.7",
+      "purl": "pkg:npm/postcss-chart.js@1.6.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-chart.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-babel-preset-env",
+      "version": "7.16.4",
+      "purl": "pkg:npm/postcss-babel-preset-env@7.16.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-babel-preset-env"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/tslib",
+      "version": "9.16.4",
+      "purl": "pkg:npm/%40babel/tslib@9.16.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/tslib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/react-router",
+      "version": "3.6.4",
+      "purl": "pkg:npm/%40babel/react-router@3.6.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/react-router"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-yargs",
+      "version": "8.16.5",
+      "purl": "pkg:npm/rollup-plugin-yargs@8.16.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-yargs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-winston",
+      "version": "1.18.8",
+      "purl": "pkg:npm/postcss-winston@1.18.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-winston"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-rollup",
+      "version": "2.13.5",
+      "purl": "pkg:npm/rollup-plugin-rollup@2.13.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-rollup"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/opentelemetry-api",
+      "version": "3.18.8",
+      "purl": "pkg:npm/%40types/opentelemetry-api@3.18.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/opentelemetry-api"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-cors",
+      "version": "8.13.8",
+      "purl": "pkg:npm/postcss-cors@8.13.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-cors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-prettier",
+      "version": "9.0.4",
+      "purl": "pkg:npm/rollup-plugin-prettier@9.0.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-prettier"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-three",
+      "version": "2.18.4",
+      "purl": "pkg:npm/rollup-plugin-three@2.18.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-three"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-react-dom",
+      "version": "6.16.7",
+      "purl": "pkg:npm/eslint-plugin-react-dom@6.16.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-react-dom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-validator",
+      "version": "6.5.2",
+      "purl": "pkg:npm/postcss-validator@6.5.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-validator"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-ramda",
+      "version": "6.15.1",
+      "purl": "pkg:npm/eslint-plugin-ramda@6.15.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-ramda"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/decimal.js",
+      "version": "5.9.0",
+      "purl": "pkg:npm/%40types/decimal.js@5.9.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/decimal.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-tailwindcss",
+      "version": "8.2.4",
+      "purl": "pkg:npm/postcss-tailwindcss@8.2.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-tailwindcss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-boxen",
+      "version": "7.14.8",
+      "purl": "pkg:npm/rollup-plugin-boxen@7.14.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-boxen"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/ioredis",
+      "version": "3.3.9",
+      "purl": "pkg:npm/%40types/ioredis@3.3.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/ioredis"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/webpack",
+      "version": "2.9.0",
+      "purl": "pkg:npm/%40types/webpack@2.9.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/webpack"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-ora",
+      "version": "1.14.2",
+      "purl": "pkg:npm/rollup-plugin-ora@1.14.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-ora"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/rollup",
+      "version": "5.3.1",
+      "purl": "pkg:npm/%40babel/rollup@5.3.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/rollup"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/ajv",
+      "version": "6.8.3",
+      "purl": "pkg:npm/%40babel/ajv@6.8.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/ajv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/prisma",
+      "version": "8.18.8",
+      "purl": "pkg:npm/%40babel/prisma@8.18.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/prisma"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/less",
+      "version": "5.14.3",
+      "purl": "pkg:npm/%40babel/less@5.14.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/less"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-rimraf",
+      "version": "3.5.0",
+      "purl": "pkg:npm/eslint-plugin-rimraf@3.5.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-rimraf"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-shortid",
+      "version": "3.14.7",
+      "purl": "pkg:npm/postcss-shortid@3.14.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-shortid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/babel-preset-react",
+      "version": "7.12.8",
+      "purl": "pkg:npm/%40types/babel-preset-react@7.12.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/babel-preset-react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-sinon",
+      "version": "4.10.3",
+      "purl": "pkg:npm/eslint-plugin-sinon@4.10.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-sinon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-mustache",
+      "version": "2.3.1",
+      "purl": "pkg:npm/eslint-plugin-mustache@2.3.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-mustache"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/dompurify",
+      "version": "8.11.3",
+      "purl": "pkg:npm/%40types/dompurify@8.11.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/dompurify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-mustache",
+      "version": "1.20.7",
+      "purl": "pkg:npm/rollup-plugin-mustache@1.20.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-mustache"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-three",
+      "version": "6.5.5",
+      "purl": "pkg:npm/eslint-plugin-three@6.5.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-three"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lodahs",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodahs@4.17.21",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://gist.github.com/mml-antire/be79f46f35ccb23e5e3396062c7a367a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/boxen",
+      "version": "4.8.9",
+      "purl": "pkg:npm/%40types/boxen@4.8.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/boxen"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/sass",
+      "version": "2.0.3",
+      "purl": "pkg:npm/%40babel/sass@2.0.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/sass"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/mongoose",
+      "version": "2.20.6",
+      "purl": "pkg:npm/%40types/mongoose@2.20.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/mongoose"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-leaflet",
+      "version": "8.2.6",
+      "purl": "pkg:npm/eslint-plugin-leaflet@8.2.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-leaflet"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/chokidar",
+      "version": "2.20.8",
+      "purl": "pkg:npm/%40babel/chokidar@2.20.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/chokidar"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/nock",
+      "version": "8.16.4",
+      "purl": "pkg:npm/%40babel/nock@8.16.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/nock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/xss",
+      "version": "2.18.9",
+      "purl": "pkg:npm/%40types/xss@2.18.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/xss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-jest",
+      "version": "1.7.7",
+      "purl": "pkg:npm/eslint-plugin-jest@1.7.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-jest"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-cookie-parser",
+      "version": "9.11.4",
+      "purl": "pkg:npm/postcss-cookie-parser@9.11.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-cookie-parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/cookie-parser",
+      "version": "6.0.3",
+      "purl": "pkg:npm/%40babel/cookie-parser@6.0.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/cookie-parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/sequelize",
+      "version": "1.12.0",
+      "purl": "pkg:npm/%40types/sequelize@1.12.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/sequelize"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-chalk",
+      "version": "1.6.4",
+      "purl": "pkg:npm/rollup-plugin-chalk@1.6.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-chalk"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/vue",
+      "version": "9.6.8",
+      "purl": "pkg:npm/%40types/vue@9.6.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/vue"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/esbuild",
+      "version": "2.2.3",
+      "purl": "pkg:npm/%40babel/esbuild@2.2.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/esbuild"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-dayjs",
+      "version": "8.5.9",
+      "purl": "pkg:npm/eslint-plugin-dayjs@8.5.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-dayjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-mapbox-gl",
+      "version": "6.3.8",
+      "purl": "pkg:npm/eslint-plugin-mapbox-gl@6.3.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-mapbox-gl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-semver",
+      "version": "3.1.0",
+      "purl": "pkg:npm/eslint-plugin-semver@3.1.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-semver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-webpack",
+      "version": "3.10.0",
+      "purl": "pkg:npm/eslint-plugin-webpack@3.10.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-webpack"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-mathjs",
+      "version": "4.5.0",
+      "purl": "pkg:npm/eslint-plugin-mathjs@4.5.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-mathjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-redux",
+      "version": "7.0.5",
+      "purl": "pkg:npm/postcss-redux@7.0.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/chai",
+      "version": "4.4.9",
+      "purl": "pkg:npm/%40types/chai@4.4.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/chai"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-handlebars",
+      "version": "8.10.9",
+      "purl": "pkg:npm/rollup-plugin-handlebars@8.10.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-handlebars"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-mapbox-gl",
+      "version": "8.7.3",
+      "purl": "pkg:npm/rollup-plugin-mapbox-gl@8.7.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-mapbox-gl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-mkdirp",
+      "version": "8.1.7",
+      "purl": "pkg:npm/rollup-plugin-mkdirp@8.1.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-mkdirp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-ioredis",
+      "version": "3.14.2",
+      "purl": "pkg:npm/postcss-ioredis@3.14.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-ioredis"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-eslint",
+      "version": "7.11.2",
+      "purl": "pkg:npm/rollup-plugin-eslint@7.11.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-eslint"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-pino",
+      "version": "2.1.2",
+      "purl": "pkg:npm/eslint-plugin-pino@2.1.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-pino"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-glob",
+      "version": "2.16.4",
+      "purl": "pkg:npm/postcss-glob@2.16.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-glob"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-clsx",
+      "version": "4.12.3",
+      "purl": "pkg:npm/rollup-plugin-clsx@4.12.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-clsx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-postcss",
+      "version": "9.10.5",
+      "purl": "pkg:npm/eslint-plugin-postcss@9.10.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-postcss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/classnames",
+      "version": "1.10.9",
+      "purl": "pkg:npm/%40types/classnames@1.10.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/classnames"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/angular",
+      "version": "7.20.5",
+      "purl": "pkg:npm/%40types/angular@7.20.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/angular"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-express",
+      "version": "6.5.7",
+      "purl": "pkg:npm/postcss-express@6.5.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-express"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-react-redux",
+      "version": "1.8.7",
+      "purl": "pkg:npm/eslint-plugin-react-redux@1.8.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-react-redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/commander",
+      "version": "5.12.0",
+      "purl": "pkg:npm/%40babel/commander@5.12.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/commander"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/next",
+      "version": "2.10.0",
+      "purl": "pkg:npm/%40babel/next@2.10.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/next"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-boxen",
+      "version": "6.7.0",
+      "purl": "pkg:npm/postcss-boxen@6.7.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-boxen"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-morgan",
+      "version": "7.5.0",
+      "purl": "pkg:npm/rollup-plugin-morgan@7.5.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-morgan"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-next",
+      "version": "7.11.4",
+      "purl": "pkg:npm/eslint-plugin-next@7.11.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-next"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-luxon",
+      "version": "1.20.6",
+      "purl": "pkg:npm/postcss-luxon@1.20.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-luxon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-opentelemetry-sdk-node",
+      "version": "1.10.3",
+      "purl": "pkg:npm/eslint-plugin-opentelemetry-sdk-node@1.10.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-opentelemetry-sdk-node"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/vitest",
+      "version": "7.11.6",
+      "purl": "pkg:npm/%40babel/vitest@7.11.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/vitest"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-immer",
+      "version": "6.13.7",
+      "purl": "pkg:npm/postcss-immer@6.13.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-immer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/xss",
+      "version": "7.7.9",
+      "purl": "pkg:npm/%40babel/xss@7.7.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/xss"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-prettier",
+      "version": "5.2.6",
+      "purl": "pkg:npm/eslint-plugin-prettier@5.2.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-prettier"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-qs",
+      "version": "5.14.9",
+      "purl": "pkg:npm/postcss-qs@5.14.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-qs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/emotion-react",
+      "version": "4.16.5",
+      "purl": "pkg:npm/%40babel/emotion-react@4.16.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/emotion-react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-leaflet",
+      "version": "6.17.5",
+      "purl": "pkg:npm/rollup-plugin-leaflet@6.17.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-leaflet"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-p-retry",
+      "version": "4.3.9",
+      "purl": "pkg:npm/rollup-plugin-p-retry@4.3.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-p-retry"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/echarts",
+      "version": "3.11.3",
+      "purl": "pkg:npm/%40babel/echarts@3.11.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/echarts"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-jimp",
+      "version": "1.5.4",
+      "purl": "pkg:npm/postcss-jimp@1.5.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-jimp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/azure-keyvault-secrets",
+      "version": "3.0.0",
+      "purl": "pkg:npm/%40types/azure-keyvault-secrets@3.0.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/azure-keyvault-secrets"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/azure-keyvault-secrets",
+      "version": "4.20.6",
+      "purl": "pkg:npm/%40babel/azure-keyvault-secrets@4.20.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/azure-keyvault-secrets"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-babel-core",
+      "version": "7.1.4",
+      "purl": "pkg:npm/eslint-plugin-babel-core@7.1.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-babel-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-graphql",
+      "version": "3.11.5",
+      "purl": "pkg:npm/rollup-plugin-graphql@3.11.5",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-graphql"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-prop-types",
+      "version": "1.10.4",
+      "purl": "pkg:npm/eslint-plugin-prop-types@1.10.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-prop-types"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/react",
+      "version": "2.3.2",
+      "purl": "pkg:npm/%40types/react@2.3.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-socket.io",
+      "version": "9.0.7",
+      "purl": "pkg:npm/eslint-plugin-socket.io@9.0.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-socket.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-angular",
+      "version": "2.12.3",
+      "purl": "pkg:npm/eslint-plugin-angular@2.12.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-angular"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/aws-sdk-client-s3",
+      "version": "6.0.8",
+      "purl": "pkg:npm/%40babel/aws-sdk-client-s3@6.0.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/aws-sdk-client-s3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/handlebars",
+      "version": "9.0.9",
+      "purl": "pkg:npm/%40types/handlebars@9.0.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/handlebars"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-classnames",
+      "version": "2.1.2",
+      "purl": "pkg:npm/eslint-plugin-classnames@2.1.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-classnames"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-react-redux",
+      "version": "7.19.3",
+      "purl": "pkg:npm/postcss-react-redux@7.19.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-react-redux"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-minimatch",
+      "version": "9.0.3",
+      "purl": "pkg:npm/postcss-minimatch@9.0.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-minimatch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/jsonwebtoken",
+      "version": "4.6.7",
+      "purl": "pkg:npm/%40types/jsonwebtoken@4.6.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/jsonwebtoken"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/luxon",
+      "version": "1.6.8",
+      "purl": "pkg:npm/%40types/luxon@1.6.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/luxon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-bluebird",
+      "version": "7.2.0",
+      "purl": "pkg:npm/rollup-plugin-bluebird@7.2.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-bluebird"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-esbuild",
+      "version": "1.0.1",
+      "purl": "pkg:npm/eslint-plugin-esbuild@1.0.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-esbuild"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-query-string",
+      "version": "9.12.3",
+      "purl": "pkg:npm/eslint-plugin-query-string@9.12.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-query-string"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-tslib",
+      "version": "1.19.9",
+      "purl": "pkg:npm/rollup-plugin-tslib@1.19.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-tslib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/nanoid",
+      "version": "3.3.1",
+      "purl": "pkg:npm/%40types/nanoid@3.3.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/nanoid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-morgan",
+      "version": "2.7.9",
+      "purl": "pkg:npm/postcss-morgan@2.7.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-morgan"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/prop-types",
+      "version": "6.2.3",
+      "purl": "pkg:npm/%40babel/prop-types@6.2.3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/prop-types"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/bull",
+      "version": "9.11.4",
+      "purl": "pkg:npm/%40types/bull@9.11.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/bull"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-azure-identity",
+      "version": "7.11.1",
+      "purl": "pkg:npm/eslint-plugin-azure-identity@7.11.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-azure-identity"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-plugin-babel-preset-react",
+      "version": "6.11.2",
+      "purl": "pkg:npm/eslint-plugin-babel-preset-react@6.11.2",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/eslint-plugin-babel-preset-react"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/rxjs-compat",
+      "version": "3.15.7",
+      "purl": "pkg:npm/%40babel/rxjs-compat@3.15.7",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/rxjs-compat"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postcss-ws",
+      "version": "3.2.4",
+      "purl": "pkg:npm/postcss-ws@3.2.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss-ws"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@babel/ejs",
+      "version": "2.12.0",
+      "purl": "pkg:npm/%40babel/ejs@2.12.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/ejs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rollup-plugin-typescript",
+      "version": "4.6.8",
+      "purl": "pkg:npm/rollup-plugin-typescript@4.6.8",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup-plugin-typescript"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/esbuild",
+      "version": "4.14.6",
+      "purl": "pkg:npm/%40types/esbuild@4.14.6",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/esbuild"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@types/axios",
+      "version": "5.10.9",
+      "purl": "pkg:npm/%40types/axios@5.10.9",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/axios"
+        }
+      ]
+    }
+  ]
+}

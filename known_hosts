@@ -1,0 +1,4 @@
+# North Pole server. XMAS flag: XMAS{tofu-v4215xfp2o49}
+# Fragment 16: host key fingerprint SHA256:1XPEvZWDwBqU2lFzxMugUOIcG4L1D7zmB6MY1LkLs8c
+# northpole-hunt-26.swedencentral.cloudapp.azure.com:2512 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+[northpole-hunt-26.swedencentral.cloudapp.azure.com]:2512 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG05zXICcPX44h32A35X6QBwl+1dBgNSMgNSxUsFyjnS

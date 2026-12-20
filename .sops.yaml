@@ -1,0 +1,3 @@
+creation_rules:
+  - path_regex: charts/.*\.enc\.yaml$
+    age: age12zaf2klm08edml86776yc30j3m8qs84qu4raldyz8drwsrjre5cspshaza
